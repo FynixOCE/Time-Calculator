@@ -1,3 +1,7 @@
+#############
+# VERSION 1.0
+#############
+
 # Gets the amount of hours
 def get_hours():
     hours = int(input("How many hours? "))
